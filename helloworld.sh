@@ -1,2 +1,3 @@
 #!/bin/bash
-echo "hello world, this is an external script"
+env=$1
+echo "hello, I am in $env"
